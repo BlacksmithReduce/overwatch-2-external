@@ -1,0 +1,17 @@
+{
+  "build": "57e9-f06ed9",
+  "stack": [
+    "ruby",
+    "php",
+    "python",
+    "java"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 803,
+  "rev": "4w6s-eb8f"
+}
+# 9ugyre
