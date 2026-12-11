@@ -1,0 +1,6 @@
+# overwatch-2-external gems (build 57e9-f06ed9)
+source "https://rubygems.org"
+
+gem "minitest"
+# dk4t-f228
+# a2cgr7
