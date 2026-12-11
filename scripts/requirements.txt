@@ -1,0 +1,4 @@
+# runtime pins for overwatch-2-external (57e9-f06ed9)
+click>=8,<9
+# f7p9-97e6
+# u4eqgt
