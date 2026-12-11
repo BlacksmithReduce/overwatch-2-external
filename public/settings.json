@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Overwatch2External": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "qzzw-bd6f"
+}
+# jezh6k
